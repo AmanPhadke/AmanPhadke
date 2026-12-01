@@ -1,17 +1,17 @@
 {
   "username": "AmanPhadke",
-  "generated_at": "2026-11-30T08:04:31Z",
+  "generated_at": "2026-12-01T15:58:03Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "total_contributions": 588,
-  "active_days": 102,
+  "total_contributions": 582,
+  "active_days": 100,
   "avg_per_active_day": 5.8,
   "current_streak": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 1,
+    "start": "2026-11-30",
+    "end": "2026-11-30"
   },
   "longest_streak": {
     "length": 7,
@@ -45,7 +45,7 @@
     },
     {
       "month": "2026-04",
-      "total": 29
+      "total": 23
     },
     {
       "month": "2026-05",
@@ -69,11 +69,15 @@
     },
     {
       "month": "2026-10",
-      "total": 63
+      "total": 61
     },
     {
       "month": "2026-11",
-      "total": 158
+      "total": 160
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -611,7 +615,7 @@
     },
     {
       "date": "2026-04-12",
-      "count": 6
+      "count": 0
     },
     {
       "date": "2026-04-13",
@@ -1367,11 +1371,11 @@
     },
     {
       "date": "2026-10-18",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-10-19",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-10-20",
@@ -1539,6 +1543,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
